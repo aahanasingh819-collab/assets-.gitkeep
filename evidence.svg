@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Engineering evidence: 82 percent lower monitoring overhead in an isolated benchmark, 350 plus registered users, top 8 of 800 teams">
+  <rect width="1200" height="170" fill="#050613"/>
+  <g font-family="Consolas,Monaco,monospace" fill="none" stroke-width="2">
+    <rect x="1" y="1" width="386" height="168" stroke="#1543a1"/><rect x="407" y="1" width="386" height="168" stroke="#a81ee6"/><rect x="813" y="1" width="386" height="168" stroke="#1543a1"/>
+    <path d="M1 43h386M407 43h386M813 43h386" stroke="#182958"/><path d="M1 1l30 42M387 1l-30 42M407 1l30 42M793 1l-30 42M813 1l30 42M1199 1l-30 42" stroke="#24b8ff"/>
+  </g>
+  <g font-family="Consolas,Monaco,monospace"><g fill="#24b8ff" font-size="13" letter-spacing="2"><text x="24" y="29">PERFORMANCE</text><text x="430" y="29" fill="#ff31d2">PRODUCT ADOPTION</text><text x="836" y="29">HACKATHON</text></g><g font-family="Inter,Arial,sans-serif" font-size="44" font-weight="800"><text x="24" y="103" fill="#ffffff">82%</text><text x="430" y="103" fill="#ffffff">350+</text><text x="836" y="103" fill="#ffffff">TOP 8</text></g><g fill="#8f9fcb" font-size="14"><text x="24" y="132">Less overhead · isolated benchmark*</text><text x="430" y="132">Registered BuildCU users</text><text x="836" y="132">Of 800 competing teams</text><text x="24" y="153" font-size="11">78.15 ms → 13.77 ms</text><text x="430" y="153" font-size="11">Student collaboration platform</text><text x="836" y="153" font-size="11">ByteXL hacXLerate · Hyderabad</text></g></g>
+</svg>

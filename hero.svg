@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">Aahana Singh — software engineering</title>
+  <desc id="d">A dark cyber tunnel made from hard-edged blue and magenta lines.</desc>
+  <rect width="1200" height="380" fill="#050613"/>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M0 0h1200v380H0z" stroke="#151a3b" stroke-width="2"/>
+    <path d="M30 31h1140M30 349h1140M30 31v318M1170 31v318" stroke="#1e2e62" stroke-width="2"/>
+    <path d="M0 60h1200M0 120h1200M0 180h1200M0 240h1200M0 300h1200" stroke="#0e1632" stroke-width="1"/>
+    <path d="M600 190L30 43M600 190L150 31M600 190L290 31M600 190L420 31M600 190L510 31M600 190L690 31M600 190L780 31M600 190L930 31M600 190L1050 31M600 190L1170 43M600 190L30 337M600 190L150 349M600 190L290 349M600 190L420 349M600 190L510 349M600 190L690 349M600 190L780 349M600 190L930 349M600 190L1050 349M600 190L1170 337" stroke="#132356" stroke-width="2"/>
+    <path d="M600 190L30 43M600 190L150 349M600 190L420 31M600 190L780 349M600 190L1050 31M600 190L1170 337" stroke="#1543a1" stroke-width="3"/>
+    <path d="M600 190L0 136M600 190L0 244M600 190L140 0M600 190L1060 0M600 190L1200 136M600 190L1200 244M600 190L140 380M600 190L1060 380" stroke="#a81ee6" stroke-width="4"/>
+    <path d="M600 190l-520-60M600 190l520-60M600 190L80 250M600 190l520 60M600 190L310 0M600 190l290-190M600 190L310 380M600 190l290 190" stroke="#24b8ff" stroke-width="3"/>
+    <path d="M520 160h160v60H520zM460 140h280v100H460zM390 115h420v150H390zM300 84h600v212H300zM170 46h860v288H170z" stroke="#253a79" stroke-width="2"/>
+    <path d="M520 160h160v60H520zM460 140h280v100H460z" stroke="#ff31d2" stroke-width="3"/>
+    <path d="M390 115h420v150H390z" stroke="#26bcff" stroke-width="3"/>
+    <path d="M300 84h600v212H300z" stroke="#194aaf" stroke-width="3"/>
+    <g stroke="#24b8ff" stroke-width="4"><path d="M40 78h40M62 58v40M1120 78h40M1138 58v40M40 302h40M62 282v40M1120 302h40M1138 282v40"/></g>
+    <g stroke="#ff31d2" stroke-width="5"><path d="M0 108h80M1120 108h80M0 272h80M1120 272h80"/></g>
+    <circle cx="600" cy="190" r="9" fill="#050613" stroke="#24b8ff" stroke-width="4"/><circle cx="600" cy="190" r="3" fill="#ff31d2"/>
+  </g>
+  <g font-family="Consolas,Monaco,monospace"><text x="55" y="84" fill="#24b8ff" font-size="15" letter-spacing="4">AAHANA SINGH / BACKEND SYSTEMS</text><text x="55" y="126" fill="#ffffff" font-size="49" font-weight="700" letter-spacing="-2">BUILD WITH INTENT.</text><text x="55" y="166" fill="#ff31d2" font-size="29" font-weight="700">MEASURE THE LATENCY.</text><text x="55" y="321" fill="#7d91cf" font-size="13" letter-spacing="2">PYTHON · DJANGO · APIS · PERFORMANCE · APPLIED AI</text><text x="1145" y="84" fill="#24b8ff" font-size="12" text-anchor="end">SYS/PROFILE_01</text><text x="1145" y="321" fill="#ff31d2" font-size="12" text-anchor="end">STATUS: BUILDING</text></g>
+</svg>
